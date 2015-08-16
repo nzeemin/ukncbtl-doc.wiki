@@ -5,6 +5,7 @@ Welcome to the UKNCBTL wiki!
 * [[Games ru]] -- скриншоты игр
 * [[Timing ru]] -- Растактовка, частоты, тайминги UKNCBTL
 * [[Debugger ru]] -- Встроенный отладчик
+* [[Qt Scripting ru]] -- Скрипты в UKNCBTL.Qt
 * [[Compatibility ru]] -- Совместимость
 * [[IDE HDD ru]] -- IDE-контроллеры и винчестеры для УКНЦ
 
