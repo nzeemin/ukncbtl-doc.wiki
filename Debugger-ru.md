@@ -7,13 +7,32 @@
 [Снимок в полном размере](https://raw.githubusercontent.com/nzeemin/ukncbtl-doc/master/screenshot/UKNCBTL-Debugger.png)
 
 Слева вверху -- экран УКНЦ.
-Слева внизу -- отладочная консоль, в которой можно вводить команды; краткий список команд выдается по команде h.
+Слева внизу -- отладочная консоль, в которой можно вводить команды.
 Справа вверху -- окно состояния текущего процессора: вверху в боксе его регистры, справа от них содержимое стека, ниже дизассемблированный блок возле адреса PC; правее вверху -- состояние портов, внизу -- состояние каналов обмена данными между процессорами.
 Справа внизу -- окно состояния памяти.
 
 Красным цветом везде отмечены ячейки памяти, которые изменились после очередного шага или прогона. Перед шагом/запуском сохраняется состояние всей памяти и регистров процессоров, что позволяет о каждой ячейке сказать, изменилась ли она.
 
 ### Команды отладочной консоли
+Краткий список команд выдается по команде `h`:
+```
+PPU:000000> h
+Console command list:
+  c          Clear console log
+  dXXXXXX    Disassemble from address XXXXXX
+  g          Go; free run
+  gXXXXXX    Go; run processor until breakpoint at address XXXXXX
+  m          Memory dump at current address
+  mXXXXXX    Memory dump at address XXXXXX
+  mrN        Memory dump at address from register N; N=0..7
+  p          Switch to other processor
+  r          Show register values
+  rN         Show value of register N; N=0..7,ps
+  rN XXXXXX  Set register N to value XXXXXX; N=0..7,ps
+  s          Step Into; executes one instruction
+  so         Step Over; executes and stops after the current instruction
+  u          Save memory dump to file memdumpXPU.bin
+```
 
 *r* -- показать содержимое регистров.
 *r1* -- показать содержимое регистра R1.
