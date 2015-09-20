@@ -1,13 +1,13 @@
 Welcome to the UKNCBTL wiki!
 
-* [[History ru]] -- История разработки UKNCBTL
-* [[Screenshots ru]] -- Снимки экрана эмулятора UKNCBTL
-* [[Games ru]] -- скриншоты игр
-* [[Users Manual ru]] -- Руководство пользователя эмулятора UKNCBTL
-* [[Timing ru]] -- Растактовка, частоты, тайминги UKNCBTL
-* [[Debugger ru]] -- Встроенный отладчик
-* [[Qt Scripting ru]] -- Скрипты в UKNCBTL.Qt
-* [[Compatibility ru]] -- Совместимость
-* [[IDE HDD ru]] -- IDE-контроллеры и винчестеры для УКНЦ
+На русском / in Russian:
+* [[История разработки UKNCBTL|History ru]]
+* [[Снимки экрана эмулятора UKNCBTL|Screenshots ru]] и [[скриншоты игр|Games ru]]
+* [[Руководство пользователя эмулятора UKNCBTL|Users Manual ru]]
+* [[IDE-контроллеры и винчестеры для УКНЦ|IDE HDD ru]]
+* [[Встроенный отладчик|Debugger ru]]
+* [[Скрипты в Qt-версии эмулятора|Qt Scripting ru]]
+* [[Совместимость|Compatibility ru]]
+* [[Растактовка, частоты, тайминги UKNCBTL|Timing ru]]
 
 _See also: [UKNCBTL utilities wiki](https://github.com/nzeemin/ukncbtl-utils/wiki)_
