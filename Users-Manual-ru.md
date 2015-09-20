@@ -133,6 +133,8 @@ _См. также: [[IDE HDD ru]]_
 
 Для загрузки с винчестера, сразу после включения выбираем в меню пункт *2 - кассета ПЗУ*.
 
+![](https://github.com/nzeemin/ukncbtl-doc/raw/master/screenshot/Uknc-hdd-15.png)
+
 #### Загрузка со Стык С2
 *TODO*: Принцип загрузки со Стык С2
 *TODO*: Утилита UkncComSender
