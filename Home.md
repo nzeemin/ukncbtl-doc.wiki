@@ -10,4 +10,7 @@ Welcome to the UKNCBTL wiki!
 * [[Совместимость|Compatibility ru]]
 * [[Растактовка, частоты, тайминги UKNCBTL|Timing ru]]
 
-_See also: [UKNCBTL utilities wiki](https://github.com/nzeemin/ukncbtl-utils/wiki)_
+Отдельно:
+* [[Иллюстрации из документа "КМ1801ВМ2 Техническое описание"|1801vm2 tech specs ru]]
+
+_См. также / See also: [UKNCBTL utilities wiki](https://github.com/nzeemin/ukncbtl-utils/wiki)_
