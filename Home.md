@@ -4,6 +4,7 @@ Welcome to the UKNCBTL wiki!
 * [[История разработки UKNCBTL|History ru]]
 * [[Снимки экрана эмулятора UKNCBTL|Screenshots ru]] и [[скриншоты игр|Games ru]]
 * [[Руководство пользователя эмулятора UKNCBTL|Users Manual ru]]
+* [[Контроллер дисковода УКНЦ|Floppy ru]]
 * [[IDE-контроллеры и винчестеры для УКНЦ|IDE HDD ru]]
 * [[Встроенный отладчик|Debugger ru]]
 * [[Скрипты в Qt-версии эмулятора|Qt Scripting ru]]
