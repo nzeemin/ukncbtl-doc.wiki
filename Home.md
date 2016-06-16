@@ -3,7 +3,7 @@ Welcome to the UKNCBTL wiki!
 На русском / in Russian:
 * [[История разработки UKNCBTL|History ru]]
 * [[Снимки экрана эмулятора UKNCBTL|Screenshots ru]] и [[скриншоты игр|Games ru]]
-* [[Руководство пользователя эмулятора UKNCBTL|Users Manual ru]]
+* [Руководство пользователя эмулятора UKNCBTL](https://www.gitbook.com/book/nzeemin/ukncbtl/details) -- на GitBook
 * [[Контроллер дисковода УКНЦ|Floppy ru]]
 * [[IDE-контроллеры и винчестеры для УКНЦ|IDE HDD ru]]
 * [[Встроенный отладчик|Debugger ru]]
