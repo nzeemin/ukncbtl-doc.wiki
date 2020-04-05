@@ -106,3 +106,4 @@ IDE-контроллер для УКНЦ — это плата расширен�
  * http://zx.pk.ru/showpost.php?p=262194&postcount=28 — Alex_K про адресное пространство и адреса регистров винчестера
  * Заказ плат реплики КНЖМД УКНЦ: http://www.phantom.sannata.ru/forum/index.php?t=8216
  * http://archive.pdp-11.org.ru/ukdwk_archive/ukncbtlwebcomplekt/Other/OlegH_WD/ — драйвер WD/WE от Олега Ховайко
+ * Образ дискеты, который используется для проверки работы винчестера в эмуляторе: https://github.com/nzeemin/ukncbtl-testbench/blob/master/data/sys1002wdx.dsk?raw=true
