@@ -21,7 +21,7 @@ Console command list:
   c          Clear console log
   dXXXXXX    Disassemble from address XXXXXX
   g          Go; free run
-  gXXXXXX    Go; run processor until breakpoint at address XXXXXX
+  gXXXXXX    Go; run and stop at address XXXXXX
   m          Memory dump at current address
   mXXXXXX    Memory dump at address XXXXXX
   mrN        Memory dump at address from register N; N=0..7
@@ -31,6 +31,10 @@ Console command list:
   rN XXXXXX  Set register N to value XXXXXX; N=0..7,ps
   s          Step Into; executes one instruction
   so         Step Over; executes and stops after the current instruction
+  b          List breakpoints set for the current processor
+  bXXXXXX    Set breakpoint at address XXXXXX
+  bcXXXXXX   Remove breakpoint at address XXXXXX
+  bc         Remove all breakpoints for the current processor
   u          Save memory dump to file memdumpXPU.bin
   udl        Save display list dump to file displaylist.txt
 ```
@@ -62,6 +66,25 @@ Console command list:
 
 *h* — показать список команд отладочной консоли.
 
+### Точки останова
+Отладчик позволяет поставить до 15 точек останова на каждый из двух процессоров.
+
+Команды отладочной консоли:
+* *b160434* — поставить точку на адрес 160434 для текущего процессора. Не сработает если такая точка останова уже есть или же если создано уже 15 точек останова для этого процессора.
+* *b* — показать список всех точек останова для текущего процессора.
+* *bc160434* — убрать точку останова для адреса 160434.
+* *bc* — удалить все точки останова для текущего процессора.
+
+### Стрелки переходов
+В отладчике показываются стрелки переходов, для того чтобы легче было понимать структуру кода:
+
+![](https://github.com/nzeemin/ukncbtl-doc/blob/master/screenshot/UKNCBTL-Debugger-curves.png)
+
+### Подсказки к текущей строке
+Для текущей строки (адрес куда указывает PC) отладчик показывает подсказки. Например, если в команде фигурирует регистр, то будет показано содержимое этого регистра. Если используется относительная адресация, то показывается содержимое памяти по данному адресу.
+
+![](https://github.com/nzeemin/ukncbtl-doc/blob/master/screenshot/UKNCBTL-Debugger-hints.png)
+
 ### Субтитры
 
 В окне дизассемблера есть возможность загрузки "субтитров" — подготовленного текста с комментариями к дизассемблированному коду. Для загрузки субтитров нужно щёлкнуть в окно дизассемблера и нажать клавишу 's'.
@@ -89,16 +112,6 @@ Console command list:
 130150:	MTPS	#0
 	RETURN
 ```
-
-### Стрелки переходов
-В отладчике показываются стрелки переходов, для того чтобы легче было понимать структуру кода:
-
-![](https://github.com/nzeemin/ukncbtl-doc/blob/master/screenshot/UKNCBTL-Debugger-curves.png)
-
-### Подсказки к текущей строке
-Для текущей строки (адрес куда указывает PC) отладчик показывает подсказки. Например, если в команде фигурирует регистр, то будет показано содержимое этого регистра. Если используется относительная адресация, то показывается содержимое памяти по данному адресу.
-
-![](https://github.com/nzeemin/ukncbtl-doc/blob/master/screenshot/UKNCBTL-Debugger-hints.png)
 
 ### Sprite Viewer
 По команде Debug > Sprite Viewer поверх окна отладчика открывается вьювер памяти в виде спрайта (Sprite Viewer).
