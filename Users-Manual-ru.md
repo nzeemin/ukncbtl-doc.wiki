@@ -248,8 +248,12 @@ _См. также: [[Debugger ru]]_
  * `/bootN` — Автозапуск эмуляции, и затем в загрузочном меню выбоор пункта N=1..7
  * `/autostart` `/autostarton` — Включение автозапуска эмуляции
  * `/noautostart` `/autostartoff` — Выключение автозапуска эмуляции
+ * `/debug` `/debugon` `/debugger` — Включение отладчика
+ * `/debugoff` `/nodebug` — Выключение отладчика
  * `/sound` `/soundon` — Включение звука
  * `/nosound` `/soundoff` — Выключение звука
+ * `/fullscreen` `/fullscreenon` — Полноэкранный режим
+ * `/windowed` `/fullscreenoff` — Оконный режим
 
 ### Литература
  * Архангельский Андрей Германович. «RT-11, Step by Step». — Москва, 1989. -- http://www.az-libr.ru/Persons/0GN/fe16506c/Books/000/Toc.shtml
