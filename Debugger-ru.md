@@ -19,12 +19,14 @@
 PPU:000000> h
 Console command list:
   c          Clear console log
+  d          Disassemble from PC; use D for short format
   dXXXXXX    Disassemble from address XXXXXX
   g          Go; free run
   gXXXXXX    Go; run and stop at address XXXXXX
   m          Memory dump at current address
   mXXXXXX    Memory dump at address XXXXXX
   mrN        Memory dump at address from register N; N=0..7
+  mXXXXXX YYYYYY  Set memory value at address XXXXXX
   p          Switch to other processor
   r          Show register values
   rN         Show value of register N; N=0..7,ps
@@ -37,21 +39,24 @@ Console command list:
   bc         Remove all breakpoints for the current processor
   u          Save memory dump to file memdumpXPU.bin
   udl        Save display list dump to file displaylist.txt
+  fcXXXXXX YYYYYY  Calculate floating number for the two octal words
 ```
 
 *c* — очистка лога отладочной консоли
 
 *r* — показать содержимое регистров.
 *r1* — показать содержимое регистра R1.
-*r1 1000* — изменить значение регистра R1 на 1000.
+*r1 1000* либо *r1=1000* — изменить значение регистра R1 на 1000.
 
 *m* — дамп памяти с текущего адреса.
 *m1000* — дамп памяти с адреса 1000.
 *mr1* — дамп памяти с адреса из регистра R1.
 
-*d1000* — дизассемблировать несколько инструкций начиная с адреса 1000.
+*m1000 177777* либо *m1000=177777* — изменить значение ячейки памяти с адресом 1000 на значение 177777.
 
-*p* — переключение отладочных окон и консоли на другой процессор (ЦП -- ПП).
+*d1000* — дизассемблировать несколько инструкций, начиная с адреса 1000.
+
+*p* — переключение отладочных окон и консоли на другой процессор (ЦП — ПП).
 
 *g* — пуск эмулятора, то же что команда Emulator > Run.
 *g1000* — поставить точку останова на адрес 1000 и пуск эмулятора.
