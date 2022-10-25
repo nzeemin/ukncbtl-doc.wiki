@@ -12,6 +12,7 @@ Welcome to the UKNCBTL wiki!
 * [[Контроллер дисковода УКНЦ|Floppy ru]]
 * [[IDE-контроллеры и винчестеры для УКНЦ|IDE HDD ru]]
 * [[Цвета на УКНЦ|Colors ru]]
+* [[Реализация Abberant Sound Module|SoundAY ru]]
 
 Отдельно:
 * [[Иллюстрации из документа "КМ1801ВМ2 Техническое описание"|1801vm2 tech specs ru]]
