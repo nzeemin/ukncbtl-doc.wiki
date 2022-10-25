@@ -27,6 +27,8 @@
  * июнь 2017 — первая версия эмулятора в браузере, как WebAssembly, сейчас он живёт [тут](https://nzeemin.github.io/ukncbtl-wasm/)
  * июль 2017 — в отладчике добавлен Sprite Viewer; утилита SavDisasm
 
+ * октябрь 2022 — в эмуляторе реализована поддержка [Aberrant Sound Module](https://github.com/aberranthacker/aberrant_sound_module)
+
 ### Ссылки
 
 * [UKNC Back to Life!](https://habr.com/post/80078/) — статья по истории разработки эмулятора на Habrahabr
