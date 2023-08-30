@@ -29,8 +29,8 @@
 - [RT–11 Commands Manual](https://www.bitsavers.org/pdf/dec/pdp11/rt11/v5.6_Aug91/AA-PDU0A-TC_RT-11_Commands_Manual_Aug91.pdf) — тут описан формат командной строки MACRO и LINK
 - [MACRO-11 Language Reference Manual](https://www.bitsavers.org/www.computer.museum.uq.edu.au/RT-11/AA-5075A-TC%20PDP-11%20MACRO-11%20Language%20Reference%20Manual.pdf)
 
-Уже довольно давно есть эмулятор PDP-11 совместимой машины + операционной системы RT-11, работающий из командной строки Windows.
-TODO ссылка
+Уже довольно давно есть **rt11.exe** — [эмулятор PDP-11 совместимой машины + операционной системы RT-11](https://emulator.pdp-11.org.ru/RT-11/), работающий из командной строки Windows.
+
 TODO Запуск MACRO/LINK под Windows через rt11.exe
 
 TODO: ошибки от MACRO и LINK, как их понять и исправить
