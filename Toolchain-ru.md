@@ -25,6 +25,13 @@
 
 Родные для RT-11 инструменты сборки это **MACRO** и **LINK**, их можно их использовать прямо на живой железной УКНЦ или в эмуляторе. Неудобства: мы ограничены средствами редактирования, которые есть на УКНЦ; на экране умещается только 25 строк по 80 символов. Также большая проблема MACRO — короткие идентификаторы, всего 6 символов. Названия файлов в RT-11 также ограничены 6-ю символами, плюс 3 символа расширения.
 
+Типичные команды сборки программы `PROG.MAC` под RT-11 выглядят так:
+```
+MACRO PROG
+LINK PROG
+```
+При этом сначала происходит компиляция `PROG.MAC` -> `PROG.OBJ`, затем линковка `PROG.OBJ` -> `PROG.SAV`.
+
 Документация по MACRO и LINK:
 - [RT–11 Commands Manual](https://www.bitsavers.org/pdf/dec/pdp11/rt11/v5.6_Aug91/AA-PDU0A-TC_RT-11_Commands_Manual_Aug91.pdf) — тут описан формат командной строки MACRO и LINK
 - [MACRO-11 Language Reference Manual](https://www.bitsavers.org/www.computer.museum.uq.edu.au/RT-11/AA-5075A-TC%20PDP-11%20MACRO-11%20Language%20Reference%20Manual.pdf)
@@ -64,6 +71,8 @@ if "%undefg%"=="" (
 - http://www.dbit.com/pub/pdp11/macro11/ — по-видимому, первоначальный вариант от Richard Krehbiel
 - [j-hoppe/MACRO11](https://github.com/j-hoppe/MACRO11) — вариант от Jörg Hoppe
 - [shattered/macro11](https://github.com/shattered/macro11) — вариант от shattered
+
+Вместо "классического" LINK из RT-11, можно использовать **pclink11**: [nzeemin/pclink11](https://github.com/nzeemin/pclink11)
 
 Ассемблер **PDPy11** [pdpy11/pdpy11](https://github.com/pdpy11/pdpy11) часто используется для разработки под БК, но может использоваться и для УКЦН. Документация: https://github.com/purplesyringa/PDPy11/blob/master/docs.md. PDPy11 написан на Python, допускает длинные имена меток. Не требует отдельного линковщика, но и не позволяет использовать готовые объектные модули (.OBJ файлы). Используем команду make_sav для получения исполнимого .SAV файла.
 
