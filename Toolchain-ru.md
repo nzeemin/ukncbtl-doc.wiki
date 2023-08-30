@@ -29,11 +29,36 @@
 - [RT–11 Commands Manual](https://www.bitsavers.org/pdf/dec/pdp11/rt11/v5.6_Aug91/AA-PDU0A-TC_RT-11_Commands_Manual_Aug91.pdf) — тут описан формат командной строки MACRO и LINK
 - [MACRO-11 Language Reference Manual](https://www.bitsavers.org/www.computer.museum.uq.edu.au/RT-11/AA-5075A-TC%20PDP-11%20MACRO-11%20Language%20Reference%20Manual.pdf)
 
+TODO: ошибки от MACRO и LINK, как их понять и исправить
+
 Уже довольно давно есть **rt11.exe** — [эмулятор PDP-11 совместимой машины + операционной системы RT-11](https://emulator.pdp-11.org.ru/RT-11/), работающий из командной строки Windows.
 
-TODO Запуск MACRO/LINK под Windows через rt11.exe
+Пример командного файла Windows, использующего rt11.exe для компиляции и линковки программы, состоящей из одного файла `PROG.MAC` (считаем что rt1.exe лежит в одной из директорий из PATH):
+```
+rt11.exe MACRO/LIST:DK: PROG.MAC
 
-TODO: ошибки от MACRO и LINK, как их понять и исправить
+for /f "delims=" %%a in ('findstr /B "Errors detected" PROG.LST') do set "errdet=%%a"
+if "%errdet%"=="Errors detected:  0" (
+  echo COMPILED SUCCESSFULLY
+) ELSE (
+  findstr /RC:"^[ABDEILMNOPQRTUZ] " PROG.LST
+  echo ======= %errdet% =======
+  exit /b
+)
+
+rt11.exe LINK PROG /MAP:PROG.MAP
+
+for /f "delims=" %%a in ('findstr /B "Undefined globals" PROG.MAP') do set "undefg=%%a"
+if "%undefg%"=="" (
+  type PROG.MAP
+  echo.
+  echo LINKED SUCCESSFULLY
+) ELSE (
+  echo ======= LINK FAILED =======
+  exit /b
+)
+```
+Здесь мы сначала выполняем компиляцию программой `MACRO` с выдачей листинга (файл с расширением `.LST`), по листингу определяем есть ли ошибки, если они есть, то показываем из листинга строки с ошибками. Далее выполняем линковку программой `LINK` с выдачей карты (файла `.MAP`), проверяем на ошибку `Undefined globals`.
 
 Существует реализация ассемблера macro11 на Си, допускает длинные имена идентификаторов, на выходе выдаёт .SAV файл либо .OBJ файл:
 - http://www.dbit.com/pub/pdp11/macro11/ — по-видимому, первоначальный вариант от Richard Krehbiel
