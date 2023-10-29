@@ -27,7 +27,9 @@
  * июнь 2017 — первая версия эмулятора в браузере, как WebAssembly, сейчас он живёт [тут](https://nzeemin.github.io/ukncbtl-wasm/)
  * июль 2017 — в отладчике добавлен Sprite Viewer; утилита SavDisasm
 
- * октябрь 2022 — в эмуляторе реализована поддержка [Aberrant Sound Module](https://github.com/aberranthacker/aberrant_sound_module)
+ * октябрь 2022 — поддержка ещё одного контроллера жёсткого диска; в эмуляторе реализована поддержка [Aberrant Sound Module](https://github.com/aberranthacker/aberrant_sound_module)
+
+ * август 2023 — экспериментальная поддержка мыши
 
 ### Ссылки
 
