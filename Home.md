@@ -1,6 +1,6 @@
-Welcome to the UKNCBTL wiki!
+# Статьи по эмулятору УКНЦ
 
-На русском / in Russian:
+Про эмулятор:
 * [[История разработки UKNCBTL|History ru]]
 * [[Снимки экрана эмулятора UKNCBTL|Screenshots ru]] и [[скриншоты игр|Games ru]]
 * [[Руководство пользователя эмулятора UKNCBTL|Users Manual ru]]
@@ -9,12 +9,15 @@ Welcome to the UKNCBTL wiki!
 * [[Скрипты в Qt-версии эмулятора|Qt Scripting ru]]
 * [[Совместимость|Compatibility ru]]
 * [[Растактовка, частоты, тайминги UKNCBTL|Timing ru]]
+
+УКНЦ и устройства для него:
+* [[Устройство памяти УКНЦ|Memory ru]]
+* [[Цвета на УКНЦ|Colors ru]]
 * [[Контроллер дисковода УКНЦ|Floppy ru]]
 * [[IDE-контроллеры и винчестеры для УКНЦ|IDE HDD ru]]
-* [[Цвета на УКНЦ|Colors ru]]
 * [[Реализация Abberant Sound Module|SoundAY ru]]
 
 Отдельно:
 * [[Иллюстрации из документа "КМ1801ВМ2 Техническое описание"|1801vm2 tech specs ru]]
 
-_См. также / See also: [UKNCBTL utilities wiki](https://github.com/nzeemin/ukncbtl-utils/wiki)_
+_См. также: [UKNCBTL utilities wiki](https://github.com/nzeemin/ukncbtl-utils/wiki)_
