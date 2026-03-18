@@ -128,12 +128,14 @@ if "%undefg%"=="" (
 - http://www.dbit.com/pub/pdp11/macro11/ — по-видимому, первоначальный вариант от Richard Krehbiel
 - [j-hoppe/MACRO11](https://github.com/j-hoppe/MACRO11) — вариант от Jörg Hoppe
 - [shattered/macro11](https://github.com/shattered/macro11) — вариант от shattered
+- [gitlab.com/Rhialto/macro11](https://gitlab.com/Rhialto/macro11) — версия от Rhialto, по поведению наиболее близкая к MACRO, плюс поддержка длинных меток; для наших нужд нужно добавлять ключ `-rt11`
 
-Вместо "классического" LINK из RT-11, можно использовать **pclink11**: [nzeemin/pclink11](https://github.com/nzeemin/pclink11)
+Вместо "классического" LINK из RT-11, на ПК можно использовать **pclink11**: [nzeemin/pclink11](https://github.com/nzeemin/pclink11)
 
 Ассемблер **PDPy11** [pdpy11/pdpy11](https://github.com/pdpy11/pdpy11) часто используется для разработки под БК, но может использоваться и для УКНЦ. Документация: https://github.com/purplesyringa/PDPy11/blob/master/docs.md. PDPy11 написан на Python, допускает длинные имена меток. Не требует отдельного линковщика, но и не позволяет использовать готовые объектные модули (.OBJ файлы). Используем команду make_sav для получения исполнимого .SAV файла.
 
-TODO: Инструменты под Linux
+Для БК-0010/0011М можно использовать кросс-ассемблер BKTurbo8 от GID. На выходе он выдаёт .BIN в БК-формате. Утилитой BkBin2Sav можем получать .SAV файл для RT-11 и использовать BKTurbo8 для компиляции программ для УКНЦ.
+
 
 ## Подготовка образа для загрузки
 
